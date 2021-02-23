@@ -1,0 +1,1 @@
+In this problem, I try to create regression model using only numpy, pandas and matplotlib. The dataset has only one variable which is 'population' and the target name is 'profit'. The solution shows how to code a regression model step by step without using SKlearn library.
